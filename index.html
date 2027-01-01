@@ -349,6 +349,22 @@
   .biz-cta a.ghost{background:transparent;color:#f6d365;border:1.5px solid rgba(246,211,101,.6)}
   .biz-note{margin:16px 0 0;text-align:center;font-size:13.5px;color:#b9cfba;line-height:1.9}
 
+
+  .biz-videos{display:grid;gap:14px;margin-top:16px}
+  @media(min-width:720px){.biz-videos{grid-template-columns:repeat(3,1fr)}}
+  .biz-video{background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .biz-video video{width:100%;aspect-ratio:9/12;object-fit:cover;background:#000;display:block}
+  .biz-video .bv-in{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .biz-video h4{margin:0;font-size:17px;font-weight:800;line-height:1.6}
+  .biz-video p{margin:0;font-size:14px;line-height:1.9;color:#4b5563}
+  .biz-save{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:999px;background:#111;color:#fff;font-weight:800;font-size:14.5px}
+  .biz-pdf{margin-top:14px;background:rgba(246,211,101,.12);border:1.5px solid rgba(246,211,101,.5);border-radius:16px;padding:20px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .biz-pdf h4{margin:0;font-size:17px;font-weight:800;color:#f6d365}
+  .biz-pdf p{margin:4px 0 0;font-size:14px;line-height:1.9;color:#e6efe4}
+  .biz-pdf .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .biz-pdf a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 22px;border-radius:999px;font-weight:800;background:linear-gradient(135deg,#f6d365,#d4a017);color:#2a1e05}
+  .biz-pdf a.ghost{background:transparent;color:#f6d365;border:1.5px solid rgba(246,211,101,.6)}
+
   /* ===== شرح الأسعار: كان وصار بكود الخصم ===== */
   .pricing{
     margin-top:22px;background:#fff;border:1.5px solid #f0d98c;border-radius:18px;
@@ -677,6 +693,45 @@ body{background:#fff}
       <p class="lead">كل شهر تستهلك قهوة وصابوناً ومنتجات لبيتك… ماذا لو صار استهلاكك نفسه بداية مشروعك؟
         مع DXN تستهلك منتجات طبيعية، وتشارك تجربتك، وتبني فريقك خطوة بخطوة من منزلك،
         وتصلك عمولات شهرية تكبر كلما كبر فريقك.</p>
+
+      <h3>🎬 عرض فكرة العمل</h3>
+      <p class="sub">شاهد العرض كاملاً: فكرة التسويق المباشر، وقصص النجاح، وعرض المنتجات، ثم تصفح ملف المنتجات.</p>
+      <div class="biz-videos">
+        <article class="biz-video">
+          <video controls playsinline preload="metadata" poster="biz-poster1.jpg" src="biz-video1.mp4"></video>
+          <div class="bv-in">
+            <h4>فكرة التسويق المباشر مع DXN 🌿</h4>
+            <p>مبارك اهتمامك بفكرة التسويق المباشر. ما البيع المباشر؟ ما شركة DXN؟ ما منتجاتها؟ وما طريقة العمل؟ تابع الفيديو لتعرف التفاصيل، وكرر المشاهدة لتقرر.</p>
+            <a class="biz-save" href="biz-video1.mp4" download>⬇️ احفظ الفيديو</a>
+          </div>
+        </article>
+        <article class="biz-video">
+          <video controls playsinline preload="metadata" poster="biz-poster2.jpg" src="biz-video2.mp4"></video>
+          <div class="bv-in">
+            <h4>قصص نجاح من بلدان مختلفة 🌟</h4>
+            <p>اسمع تجربة بدء مشروع DXN بجانب الوظيفة دون تعارض مع الدوام، وتعرّف على طريقة البدء خطوة خطوة.</p>
+            <a class="biz-save" href="biz-video2.mp4" download>⬇️ احفظ الفيديو</a>
+          </div>
+        </article>
+        <article class="biz-video">
+          <video controls playsinline preload="metadata" poster="biz-poster3.jpg" src="biz-video3.mp4"></video>
+          <div class="bv-in">
+            <h4>عرض المنتجات والمكملات الغذائية ✨</h4>
+            <p>شاهد عرض منتجات DXN ومكملاتها الغذائية، وتعرّف على ما يرافق روتينك اليومي ضمن فكرة العمل.</p>
+            <a class="biz-save" href="biz-video3.mp4" download>⬇️ احفظ الفيديو</a>
+          </div>
+        </article>
+      </div>
+      <div class="biz-pdf">
+        <div>
+          <h4>📄 ملف منتجات DXN</h4>
+          <p>تصفح ملف المنتجات كاملاً (56 صفحة) وتعرّف على منتجات الشركة قبل أن تبدأ.</p>
+        </div>
+        <div class="btns">
+          <a href="products.pdf" target="_blank" rel="noopener">افتح ملف المنتجات</a>
+          <a class="ghost" href="products.pdf" download>⬇️ احفظ الملف</a>
+        </div>
+      </div>
 
       <h3>كيف تبدأ؟ أربع خطوات بسيطة 👣</h3>
       <p class="sub">بدون محل، وبدون دوام، وبدون رأس مال كبير.</p>
